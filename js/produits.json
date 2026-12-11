@@ -126,21 +126,12 @@
     "image": "image/prime-video.jpeg"
   },
   {
-    "id": 15,
-    "categorie": "Streaming TV",
-    "sousCategorie": "IPTV",
-    "nom": "Abonnement solo",
-    "description": "Livraison rapide",
-    "prix": 3500,
-    "image": "image/iptv.jpeg"
-  },
-  {
     "id": 16,
     "categorie": "Streaming musique",
     "sousCategorie": "Apple Music",
     "nom": "Individuel",
     "description": "1 compte personnel. Livraison rapide",
-    "prix": 3500,
+    "prix": 9000,
     "image": "image/app-music.jpeg"
   },
   {
@@ -228,7 +219,7 @@
     "id": 28,
     "categorie": "Gaming",
     "sousCategorie": "Play station network",
-    "nom": "10 USD",
+    "nom": "10 USD (Region USA)",
     "description": "Achète tes Cartes cadeaux play station network en moins de 5 minutes",
     "prix": 7500,
     "image": "image/cc-playstation.jpg"
@@ -237,7 +228,7 @@
     "id": 29,
     "categorie": "Gaming",
     "sousCategorie": "Play station network",
-    "nom": "25 USD",
+    "nom": "25 USD (Region USA)",
     "description": "Achète tes Cartes cadeaux play station network en moins de 5 minutes",
     "prix": 18000,
     "image": "image/cc-playstation.jpg"
@@ -246,7 +237,7 @@
     "id": 30,
     "categorie": "Gaming",
     "sousCategorie": "Play station network",
-    "nom": "50 USD",
+    "nom": "50 USD (Region USA)",
     "description": "Achète tes Cartes cadeaux play station network en moins de 5 minutes",
     "prix": 35000,
     "image": "image/cc-playstation.jpg"

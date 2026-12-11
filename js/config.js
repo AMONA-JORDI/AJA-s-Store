@@ -21,7 +21,7 @@ const CONFIG = {
     },
     vendeurWhatsapp: "242069453774",
     reseaux: {
-        tiktok: "https://www.tiktok.com/@ajastore65?_r=1&_t=ZS-9BwdALTGbC8",
+        tiktok: "https://www.tiktok.com/@ajas.store?_r=1&_t=ZS-9C8GGo2kVHg",
         chaineWhatsapp: "https://whatsapp.com/channel/0029VbEOmE2I1rcoEi9UPI0u",
         whatsappCollab: "https://wa.me/242069453774?text="
     }
@@ -104,10 +104,6 @@ const SOUS_CATEGORIES_CONFIG = {
     "Prime video": {
         description: "Abonnements Prime video",
         image: "image/prime-video.jpeg"
-    },
-    "IPTV": {
-        description: "Abonnements IPTV",
-        image: "image/iptv.jpeg"
     },
     "Spotify": {
         description: "Abonnements Spotify",
